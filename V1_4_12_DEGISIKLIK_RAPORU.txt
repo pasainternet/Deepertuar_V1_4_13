@@ -1,0 +1,18 @@
+DEE PERTUAR V1.4.12 – KULLANIM KOLAYLIĞI GÜNCELLEMESİ
+
+Yapılanlar:
+- Ayarlar paneli sahnenin alt kenarına kadar uzanacak, güvenli alan payları korunacak ve panel kendi içinde kaydırılacak şekilde düzenlendi.
+- Webden Şarkı Yükle ekranından sağa kaydırarak geri çıkış eklendi.
+- Akorlar ve Pozisyonlar alt ekranlarından sağa kaydırarak geri çıkış eklendi.
+- WKWebView için yatay geri/ileri gezinme hareketleri etkinleştirildi.
+- Güncellemeleri kontrol et ve Güncelle düğmeleri GitHub'a yönlendirmek yerine uygulama içinde “Güncel sürümü kullanıyorsunuz. (V1.4.12)” bilgisini gösterecek.
+- Workflow, klasör, ZIP ve IPA adları V1.4.12 biçiminde eşitlendi.
+- IPA kaynak ZIP'e eklenmedi.
+- Swift değişikliği yalnızca WKWebView geri/ileri kaydırma özelliğini açar; CoreMIDI/VoiceLive kodları değiştirilmedi.
+
+Kontroller:
+- 21 inline JavaScript bloğunda Node.js syntax kontrolü: başarılı.
+- MIDI protocol smoke test: başarılı.
+- Preset parser: 472 sıralı değer başarılı.
+- MIDI parametre yazma testi: başarılı.
+- Chromium canlı UI testi ağ erişim politikası nedeniyle tamamlanamadı; iPad testi gereklidir.
